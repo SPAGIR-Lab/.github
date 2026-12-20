@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.jpg" alt="SPAGIR Lab — Interactive Chemistry & AI Retrosynthesis" width="100%" />
+  <img src="https://raw.githubusercontent.com/SPAGIR-Lab/.github/main/assets/banner.jpg" alt="SPAGIR Lab — Interactive Chemistry & AI Retrosynthesis" width="100%" />
 </p>
 
 <h1 align="center">SPAGIR Lab</h1>
